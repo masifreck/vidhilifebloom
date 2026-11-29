@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 
 import HeroCarousel from '@/components/Hero/HeroCarousel';
 import ServiceCategories from '@/components/Services/ServiceCategories';
-import AboutSection from '@/components/AboutSection/AboutSection';
+import PartnersSection from '@/components/Partners/PartnersSection';
 import ContactSection from '@/components/ContactSection/ContactSection';
 
 export default function HomePage() {
@@ -11,6 +11,7 @@ export default function HomePage() {
       <HeroCarousel />
 
       <ServiceCategories />
+      <PartnersSection variant="home" />
 
 
 

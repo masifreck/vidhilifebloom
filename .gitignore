@@ -32,7 +32,7 @@ yarn-error.log*
 
 # environment variables
 .env*
-
+.env.local
 # vercel
 .vercel
 

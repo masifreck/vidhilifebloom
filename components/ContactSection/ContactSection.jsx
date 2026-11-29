@@ -37,15 +37,6 @@ const [initialCategory, setInitialCategory] = useState(
   const [status, setStatus] = useState('idle');
   const [errorMessage, setErrorMessage] = useState('');
 
-  /*
-   * -------------------------------------------------------
-   * AUTO SELECT SERVICE FROM URL
-   *
-   * Example:
-   * /contact?service=Physiotherapy
-   * -------------------------------------------------------
-   */
-
   useEffect(() => {
     const serviceFromUrl = searchParams.get('service');
 
@@ -57,12 +48,6 @@ const [initialCategory, setInitialCategory] = useState(
     }
   }, [searchParams]);
 
-  /*
-   * -------------------------------------------------------
-   * HANDLE INPUT CHANGE
-   * -------------------------------------------------------
-   */
-
   const handleChange = (event) => {
     const { name, value } = event.target;
 
@@ -71,12 +56,6 @@ const [initialCategory, setInitialCategory] = useState(
       [name]: value,
     }));
   };
-
-  /*
-   * -------------------------------------------------------
-   * SUBMIT CONTACT FORM
-   * -------------------------------------------------------
-   */
 
   const handleSubmit = async (event) => {
     event.preventDefault();

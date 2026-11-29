@@ -1,4 +1,6 @@
 import AboutSection from '@/components/AboutSection/AboutSection';
+import PartnersSection from '@/components/Partners/PartnersSection';
+
 
 export const metadata = {
   title: 'About Us',
@@ -22,7 +24,7 @@ export default function AboutPage() {
       ========================== */}
 
       <AboutSection />
-
+ <PartnersSection variant="about" />
     </div>
   );
 }

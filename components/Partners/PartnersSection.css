@@ -1,0 +1,251 @@
+
+.partners-section {
+  padding: 80px 0;
+  background: #f7fafa;
+  position: relative;
+  overflow: hidden;
+}
+
+.partners-section .partners-header {
+  max-width: 680px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.partners-section .section-label {
+  display: inline-block;
+  color: var(--primary, #0b7a75);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.partners-section .partners-header h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+  color: #172121;
+  margin: 0 0 16px;
+}
+
+.partners-section .partners-header h2 span {
+  color: var(--primary, #0b7a75);
+}
+
+.partners-section .partners-header p {
+  color: #667575;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 590px;
+  margin: 0 auto;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.partner-card {
+  min-height: 190px;
+  background: #ffffff;
+  border: 1px solid #e2ebea;
+  border-radius: 22px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(11, 122, 117, 0.2);
+  box-shadow: 0 14px 36px rgba(23, 33, 33, 0.07);
+}
+
+.partner-logo {
+  flex: 0 0 150px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.partner-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.partner-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.partner-info h3 {
+  color: #172121;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.partner-tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 100px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.partner-tag.partner {
+  color: #0b7a75;
+  background: #e8f7f5;
+}
+
+.partner-tag.client {
+  color: #4d5c8a;
+  background: #eef1fa;
+}
+
+/* About page compact version */
+
+.partners-section.partners-compact {
+  padding: 54px 0;
+  background: #ffffff;
+}
+
+.partners-compact .partners-header {
+  margin-bottom: 28px;
+}
+
+.partners-compact .partners-header h2 {
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.partners-compact .partners-header p {
+  font-size: 14px;
+}
+
+.partners-compact .partners-grid {
+  max-width: 780px;
+  gap: 18px;
+}
+
+.partners-compact .partner-card {
+  min-height: 150px;
+  padding: 22px;
+  border-radius: 18px;
+  gap: 20px;
+}
+
+.partners-compact .partner-logo {
+  flex-basis: 120px;
+  height: 75px;
+}
+
+.partners-compact .partner-info h3 {
+  font-size: 16px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .partners-section {
+    padding: 65px 0;
+  }
+
+  .partners-grid {
+    gap: 18px;
+  }
+
+  .partner-card {
+    padding: 22px;
+    gap: 20px;
+  }
+
+  .partner-logo {
+    flex-basis: 120px;
+    height: 85px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .partners-section {
+    padding: 52px 0;
+  }
+
+  .partners-section .partners-header {
+    margin-bottom: 28px;
+  }
+
+  .partners-section .partners-header h2 {
+    font-size: 28px;
+    letter-spacing: -0.7px;
+  }
+
+  .partners-section .partners-header p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .partner-card {
+    min-height: 135px;
+    padding: 20px;
+    border-radius: 18px;
+    gap: 18px;
+  }
+
+  .partner-logo {
+    flex: 0 0 115px;
+    height: 75px;
+  }
+
+  .partner-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .partners-compact {
+    padding: 42px 0;
+  }
+
+  .partners-compact .partner-card {
+    min-height: 120px;
+  }
+}
+
+@media (max-width: 380px) {
+  .partner-card {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .partner-logo {
+    flex-basis: 95px;
+    height: 65px;
+  }
+
+  .partner-info h3 {
+    font-size: 15px;
+  }
+}

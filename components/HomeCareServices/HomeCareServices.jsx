@@ -8,7 +8,7 @@ import {
   MdOutlineMedicalServices,
   MdOutlineWheelchairPickup,
   MdOutlineMonitorHeart,
-  MdOutlineCorporateFare,
+
   MdOutlineElderly,
 } from 'react-icons/md';
 
@@ -55,22 +55,7 @@ const services = [
     icon: MdOutlineWheelchairPickup,
     theme: 'green',
   },
-  {
-    id: 6,
-    title: 'General Health Checkup',
-    description:
-      'Preventive screenings and health-check camps for schools and corporate clients.',
-    icon: MdOutlineMonitorHeart,
-    theme: 'rose',
-  },
-  {
-    id: 7,
-    title: 'Onsite Medical Room',
-    description:
-      'On-site medical rooms and health talks to support corporate employee well-being.',
-    icon: MdOutlineCorporateFare,
-    theme: 'indigo',
-  },
+
 ];
 
 const getContactUrl = (service) =>
