@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+
+# These values are intentionally public: the contact email is displayed in the
+# site footer, and the SMTP host/port are standard Zoho settings. ZOHO_PASSWORD
+# is deliberately NOT listed so it remains protected by secrets scanning.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "CONTACT_EMAIL,ZOHO_EMAIL,ZOHO_HOST,ZOHO_PORT"
